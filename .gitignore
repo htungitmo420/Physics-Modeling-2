@@ -1,0 +1,4 @@
+# Ignore Microsoft Word documents and PDFs
+*.docx
+*.pdf
+*.html
